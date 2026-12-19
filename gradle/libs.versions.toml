@@ -4,7 +4,7 @@ mockito = "5.25.0"
 instancio = "6.2.2"
 assertj = "3.27.7"
 jspecify = "1.0.1"
-errorprone = "2.53.0"
+errorprone = "2.54.0"
 nullaway = "0.14.4"
 palantir-java-format = "2.102.0"
 
